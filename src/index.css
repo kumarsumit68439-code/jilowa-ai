@@ -1,0 +1,10 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+html,body,#root{height:100dvh;margin:0;overflow:hidden;overscroll-behavior:none}
+body{@apply bg-canvas text-ink antialiased;touch-action:pan-x pan-y}
+#chatScrollArea,#sidebarScrollList,#modalScrollBody{overflow-y:auto;overscroll-behavior:contain}
+input,textarea,select{font-size:16px;@apply bg-canvas border border-line rounded-lg px-3 py-2 outline-none focus:border-accent}
+.btn{@apply rounded-lg border border-line px-3 py-2 hover:border-accent}
+.primary{@apply rounded-lg bg-accent text-canvas font-semibold px-4 py-2 disabled:opacity-50}
+.md>*{margin:.6em 0}.md pre{overflow-x:auto}.md ul{list-style:disc;padding-left:1.3em}.md ol{list-style:decimal;padding-left:1.3em}.md a{@apply text-accent underline}.md table{display:block;overflow-x:auto}.md td,.md th{@apply border border-line px-2}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}}.rise{animation:rise .35s ease-out}
+@media(prefers-reduced-motion:reduce){.rise{animation:none}}
