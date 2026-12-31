@@ -3,12 +3,12 @@
   "appName": "Jilowa AI",
   "webDir": "dist",
   "server": {
-    "url": "https://vercel.app",
+    "url": "https://jilowa-ai-two.vercel.app",
     "cleartext": false,
     "allowNavigation": [
       "jilowa-ai-two.vercel.app",
       "*.firebaseapp.com",
-      "google.com",
+      "accounts.google.com",
       "*.googleapis.com"
     ]
   },
